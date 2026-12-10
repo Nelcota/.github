@@ -1,28 +1,36 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/logo-dark.svg">
-    <img src="profile/logo-light.svg" alt="Símbolo da Nelcota" width="64" height="64">
+    <img src="profile/logo-light.svg" alt="Nelcota logo" width="64" height="64">
   </picture>
-  <h1>Comunidade Nelcota</h1>
-  <p>Perfil público, guias de contribuição e modelos compartilhados no GitHub.</p>
-  <p><a href="https://github.com/Nelcota">Perfil da organização</a> · <a href="https://github.com/orgs/Nelcota/repositories?type=public">Repositórios públicos</a></p>
+  <h1>Nelcota Community</h1>
+  <p>The public organization profile, contribution guides, and shared GitHub templates.</p>
+  <p><a href="https://github.com/Nelcota">Organization profile</a> · <a href="https://github.com/Nelcota/NelcotaSkills">Nelcota Skills</a> · <a href="https://github.com/orgs/Nelcota/repositories?type=public">Public repositories</a></p>
 </div>
 
-## Participe
+## Find what you need
 
-Use o repositório correspondente para abrir uma issue ou enviar um pull request.
+Use the repository where the work belongs to report a bug, request a feature, or submit a change.
 
-| Objetivo | Guia |
+| If you want to | Start here |
 | --- | --- |
-| Enviar uma correção ou sugerir uma melhoria | [Guia de contribuição](CONTRIBUTING.md) |
-| Pedir ajuda | [Orientações de suporte](SUPPORT.md) |
-| Relatar uma vulnerabilidade em particular | [Política de segurança](SECURITY.md) |
-| Entender as regras de convivência | [Código de conduta](CODE_OF_CONDUCT.md) |
+| Propose a change or submit a pull request | [Contributing guide](CONTRIBUTING.md) |
+| Ask a question or troubleshoot a problem | [Support guide](SUPPORT.md) |
+| Report a vulnerability privately | [Security policy](SECURITY.md) |
+| Understand the standards for participation | [Code of conduct](CODE_OF_CONDUCT.md) |
 
-## Arquivos compartilhados
+## Shared files
 
-- [README do perfil](profile/README.md) exibido na página da organização.
-- [Formulários de issues](.github/ISSUE_TEMPLATE/) para relatar bugs e sugerir melhorias.
-- [Modelo de pull request](.github/pull_request_template.md) para descrever mudanças.
+- The [profile README](profile/README.md) appears on the organization's Overview tab.
+- The [issue forms](.github/ISSUE_TEMPLATE/) collect bug reports and feature requests.
+- The [pull request template](.github/pull_request_template.md) records what changed and how it was checked.
 
-Os arquivos deste repositório estão sob a licença [Apache-2.0](LICENSE).
+Repositories can provide their own community guidelines and templates.
+
+## Nelcota Skills
+
+Browse the [skill catalog](https://github.com/Nelcota/NelcotaSkills#skill-catalog) for UI audits, responsive screenshots, and modern TypeScript guidance. The [installation guide](https://github.com/Nelcota/NelcotaSkills#quick-start) covers adding one skill or the full collection.
+
+## License
+
+This repository is licensed under [Apache-2.0](LICENSE).
